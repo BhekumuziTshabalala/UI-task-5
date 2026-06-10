@@ -1,6 +1,6 @@
 # Restaurant Website Layout Project
 
-**Advanced Workbook Task 5 project for Web Application Development DLBCSWAD01**
+**Advanced Workbook Task 4 project for Web Application Development DLBCSWAD01**
 
 ## Overview
 This repository contains the design and implementation details for a fictional restaurant's website. The project serves as a comprehensive study of four different web layout approaches: Fixed, Fluid, Adaptive, and Responsive. 
